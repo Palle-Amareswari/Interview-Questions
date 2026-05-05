@@ -1,4 +1,5 @@
 **1.**  What is CloudWatch in AWS and why is it used?
+
 Ans:  CloudWatch is a monitoring and observability service. It is used to collect data like metrics and logs, and also helps in monitor resource health, 
 and automate actions based on that data (like scaling or triggering notifications or sending alarms).
 
